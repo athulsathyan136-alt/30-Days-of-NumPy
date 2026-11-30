@@ -1,0 +1,10 @@
+Position,Current_Token,Predicted_Next_Token,Actual_Next_Token,Maximum_Probability
+0,the,dog,cat,0.8477176341751982
+1,cat,mat,sat,0.31724013414556995
+2,sat,mat,on,0.31726720881267556
+3,on,the,mat,0.2952641832984136
+4,mat,dog,the,0.32699294549288166
+5,the,dog,dog,0.5389149663285671
+6,dog,dog,sat,0.4553286828811699
+7,sat,dog,on,0.5002843200055479
+8,on,dog,rug,0.6198813676417013
