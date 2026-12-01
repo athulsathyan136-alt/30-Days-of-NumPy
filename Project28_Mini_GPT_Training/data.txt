@@ -1,0 +1,8 @@
+the cat sat on the mat.
+the dog sat on the rug.
+the cat and the dog sat together.
+the dog ran on the road.
+the cat slept on the mat.
+the cat sat on the rug.
+the dog slept on the mat.
+the cat and the dog played together.
