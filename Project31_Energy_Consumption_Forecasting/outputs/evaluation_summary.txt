@@ -1,0 +1,32 @@
+ENERGY CONSUMPTION FORECASTING RESULTS
+--------------------------------------
+MAE: 4.2202 kWh
+RMSE: 5.4165 kWh
+R2: 0.9400
+Best validation loss: 0.048632
+
+24-HOUR FORECAST
+Hour 1: 165.58 kWh
+Hour 2: 159.08 kWh
+Hour 3: 153.70 kWh
+Hour 4: 147.53 kWh
+Hour 5: 145.15 kWh
+Hour 6: 147.24 kWh
+Hour 7: 150.37 kWh
+Hour 8: 159.11 kWh
+Hour 9: 170.79 kWh
+Hour 10: 186.96 kWh
+Hour 11: 201.50 kWh
+Hour 12: 211.50 kWh
+Hour 13: 213.66 kWh
+Hour 14: 213.23 kWh
+Hour 15: 207.59 kWh
+Hour 16: 200.76 kWh
+Hour 17: 193.50 kWh
+Hour 18: 185.12 kWh
+Hour 19: 177.98 kWh
+Hour 20: 174.62 kWh
+Hour 21: 172.18 kWh
+Hour 22: 170.50 kWh
+Hour 23: 168.93 kWh
+Hour 24: 169.08 kWh
