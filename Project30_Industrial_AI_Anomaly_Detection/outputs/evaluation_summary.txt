@@ -1,0 +1,11 @@
+INDUSTRIAL ANOMALY DETECTION RESULTS
+------------------------------------
+Threshold: 0.026298
+Accuracy: 0.9920
+Precision: 0.9615
+Recall: 1.0000
+F1 Score: 0.9804
+True Positive: 100
+True Negative: 396
+False Positive: 4
+False Negative: 0
