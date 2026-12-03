@@ -1,3 +1,5 @@
 .venv/
 __pycache__/
 *.pyc
+# Large downloaded datasets
+Project32_Real_World_Energy_ML_Comparison/data/household_power_consumption.txt
