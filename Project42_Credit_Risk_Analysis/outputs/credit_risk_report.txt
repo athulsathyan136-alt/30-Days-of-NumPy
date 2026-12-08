@@ -1,0 +1,125 @@
+CREDIT RISK ANALYSIS REPORT
+=============================================
+
+DATASET INFORMATION
+-------------------------
+Number of applications: 2000
+Dataset type: Synthetic educational data
+
+FINANCIAL STATISTICS
+-------------------------
+
+Age
+mean: 46.48
+median: 47.00
+std: 16.76
+minimum: 18.00
+maximum: 75.00
+q25: 32.00
+q75: 61.00
+
+Annual_Income
+mean: 56193.00
+median: 49074.74
+std: 33023.61
+minimum: 12000.00
+maximum: 250000.00
+q25: 33494.84
+q75: 69907.07
+
+Loan_Amount
+mean: 37045.02
+median: 29138.66
+std: 30721.33
+minimum: 1214.42
+maximum: 254765.38
+q25: 16008.25
+q75: 48424.05
+
+Credit_Score
+mean: 679.57
+median: 678.72
+std: 63.77
+minimum: 475.66
+maximum: 850.00
+q25: 635.90
+q75: 720.37
+
+Employment_Years
+mean: 17.29
+median: 17.45
+std: 10.04
+minimum: 0.01
+maximum: 34.98
+q25: 8.64
+q75: 25.86
+
+Existing_Annual_Debt
+mean: 19035.42
+median: 15058.49
+std: 16118.83
+minimum: 552.94
+maximum: 137859.55
+q25: 7529.13
+q75: 25890.30
+
+Loan_Term_Years
+mean: 4.74
+median: 5.00
+std: 3.10
+minimum: 1.00
+maximum: 10.00
+q25: 2.00
+q75: 7.00
+
+Loan_to_Income
+mean: 0.66
+median: 0.66
+std: 0.32
+minimum: 0.10
+maximum: 1.82
+q25: 0.39
+q75: 0.93
+
+Debt_to_Income
+mean: 0.34
+median: 0.35
+std: 0.18
+minimum: 0.02
+maximum: 1.14
+q25: 0.18
+q75: 0.50
+
+RISK CATEGORY COUNTS
+-------------------------
+High Risk: 6
+Low Risk: 815
+Medium Risk: 1179
+
+RULE-BASED CLASSIFIER EVALUATION
+-------------------------
+TP: 81
+TN: 115
+FP: 399
+FN: 5
+Accuracy: 0.3267
+Precision: 0.1688
+Recall: 0.9419
+F1: 0.2862
+
+CORRELATION WITH SYNTHETIC DEFAULT
+-------------------------
+Annual_Income: -0.0051
+Loan_Amount: 0.0758
+Credit_Score: -0.2463
+Employment_Years: -0.0098
+Existing_Annual_Debt: 0.1375
+
+LIMITATIONS
+-------------------------
+All records and outcomes are synthetic.
+Risk categories and rules are illustrative only.
+The rule-based classifier is not a lending model.
+Correlation does not establish causation.
+
+PROJECT COMPLETED
