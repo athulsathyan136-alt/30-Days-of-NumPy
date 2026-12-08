@@ -1,0 +1,112 @@
+PATIENT HEALTH DATA ANALYSIS REPORT
+=============================================
+
+DATASET INFORMATION
+-------------------------
+Total patient records: 1000
+Data type: Synthetic educational data
+
+OVERALL STATISTICS
+-------------------------
+
+Age
+Mean: 49.19
+Median: 49.00
+Standard deviation: 18.18
+Minimum: 18.00
+Maximum: 80.00
+25th percentile: 33.00
+75th percentile: 65.00
+
+Height_cm
+Mean: 168.16
+Median: 167.90
+Standard deviation: 9.49
+Minimum: 140.60
+Maximum: 195.40
+25th percentile: 161.40
+75th percentile: 175.22
+
+Weight_kg
+Mean: 72.18
+Median: 71.90
+Standard deviation: 13.70
+Minimum: 33.50
+Maximum: 115.20
+25th percentile: 62.68
+75th percentile: 81.12
+
+Systolic_BP
+Mean: 121.92
+Median: 121.60
+Standard deviation: 13.42
+Minimum: 76.40
+Maximum: 167.80
+25th percentile: 112.97
+75th percentile: 131.12
+
+Diastolic_BP
+Mean: 72.74
+Median: 72.90
+Standard deviation: 8.58
+Minimum: 34.20
+Maximum: 100.00
+25th percentile: 67.20
+75th percentile: 78.60
+
+Heart_Rate
+Mean: 75.11
+Median: 74.40
+Standard deviation: 10.13
+Minimum: 44.40
+Maximum: 106.00
+25th percentile: 68.60
+75th percentile: 82.20
+
+BMI
+Mean: 25.77
+Median: 25.63
+Standard deviation: 5.66
+Minimum: 10.73
+Maximum: 44.86
+25th percentile: 21.67
+75th percentile: 29.53
+
+BMI CATEGORY COUNTS
+-------------------------
+underweight: 94
+normal_range: 366
+overweight: 318
+obesity_range: 222
+illustrative_bp_flag: 404
+
+AGE GROUP ANALYSIS
+-------------------------
+
+Age group: 18-29
+Patient count: 204
+Average BMI: 25.54
+Average systolic BP: 113.09
+
+Age group: 30-44
+Patient count: 199
+Average BMI: 25.79
+Average systolic BP: 116.82
+
+Age group: 45-59
+Patient count: 261
+Average BMI: 26.31
+Average systolic BP: 123.89
+
+Age group: 60+
+Patient count: 336
+Average BMI: 25.46
+Average systolic BP: 128.76
+
+LIMITATIONS
+-------------------------
+All records are synthetic and are not real patient data.
+Categories and thresholds are educational examples only.
+This report is not a medical diagnosis.
+
+PROJECT COMPLETED
