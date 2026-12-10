@@ -1,0 +1,44 @@
+
+DBSCAN CUSTOMER SEGMENTATION REPORT
+==================================================
+
+Dataset
+-------
+Total customers: 600
+Features: 3
+
+Features used
+-------------
+Age
+Annual Income
+Spending Score
+
+DBSCAN Configuration
+--------------------
+Epsilon: 0.5
+Minimum samples: 8
+
+Clustering Results
+------------------
+Clusters discovered: 1
+Noise points: 48
+Noise percentage: 8.00%
+
+Silhouette Score
+----------------
+nan
+
+Interpretation
+--------------
+DBSCAN discovers dense groups of observations.
+Observations that do not belong to a dense group
+are classified as noise.
+
+A smaller epsilon generally produces more noise.
+A larger epsilon can merge separate clusters.
+
+Important
+---------
+This dataset is synthetic and the clusters are
+for educational purposes only.
+DBSCAN results depend on parameter selection.
