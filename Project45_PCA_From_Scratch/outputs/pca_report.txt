@@ -1,0 +1,44 @@
+
+PRINCIPAL COMPONENT ANALYSIS REPORT
+==================================================
+
+Dataset
+-------
+Number of samples: 1000
+Original features: 8
+
+Dimensionality Reduction
+------------------------
+Original dimensions: 8
+Reduced dimensions: 2
+
+Explained Variance
+------------------
+PC1: 52.29%
+PC2: 27.78%
+
+Combined explained variance:
+80.06%
+
+Reconstruction
+--------------
+Reconstruction MSE: 0.199157
+
+Algorithm
+---------
+Principal Component Analysis
+Implementation: NumPy from scratch
+Eigenvalue method: numpy.linalg.eigh
+
+Conclusion
+----------
+PCA reduced the dataset from eight features to two
+principal components.
+
+The explained variance indicates how much of the
+original dataset's variance is retained.
+
+Reconstruction error measures information lost
+when the data is compressed.
+
+This is a synthetic educational dataset.
