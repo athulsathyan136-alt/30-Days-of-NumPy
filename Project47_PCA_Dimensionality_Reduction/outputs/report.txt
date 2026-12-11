@@ -1,0 +1,8 @@
+
+PCA DIMENSIONALITY REDUCTION REPORT
+
+Original shape: (300, 5)
+Reduced shape: (300, 2)
+
+Variance retained: 99.44%
+Reconstruction MSE: 0.005558
