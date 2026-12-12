@@ -1,0 +1,16 @@
+NEURAL NETWORK FROM SCRATCH
+========================================
+
+Project: XOR Classification
+Library: NumPy
+Architecture: 2 -> 8 -> 1
+Training epochs: 10000
+Learning rate: 0.1
+
+Initial loss: 0.738491
+Final loss: 0.001936
+Accuracy: 100.00%
+
+Model files:
+training_history.csv
+trained_model.npz
