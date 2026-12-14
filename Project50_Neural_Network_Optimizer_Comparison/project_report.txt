@@ -1,0 +1,91 @@
+
+PROJECT 50: NEURAL NETWORK OPTIMIZER COMPARISON
+================================================
+
+1. PROJECT OVERVIEW
+
+This project implements and compares four optimization
+algorithms using a neural network built from scratch
+with NumPy.
+
+The neural network learns the XOR logical operation.
+
+2. DATASET
+
+Dataset: XOR
+
+Input features: 2
+Hidden neurons: 8
+Output neurons: 1
+
+Training samples: 4
+
+3. NEURAL NETWORK ARCHITECTURE
+
+Input Layer: 2 neurons
+Hidden Layer: 8 neurons
+Output Layer: 1 neuron
+
+Activation Function: Sigmoid
+Loss Function: Binary Cross-Entropy
+Epochs: 10000
+
+4. OPTIMIZERS IMPLEMENTED
+
+1. Stochastic Gradient Descent (SGD)
+2. Momentum
+3. RMSProp
+4. Adam
+
+5. EXPERIMENTAL RESULTS
+
+Optimizer       Accuracy       Final Loss
+
+SGD             100%           0.0129556950
+Momentum        100%           0.0128499999
+RMSProp         100%           0.0000000100
+Adam            100%           0.0000102020
+
+6. OBSERVATIONS
+
+All four optimizers successfully learned the XOR dataset.
+
+SGD achieved 100% classification accuracy.
+
+Momentum achieved 100% classification accuracy
+with slightly lower loss than SGD.
+
+RMSProp achieved the lowest final loss in this experiment.
+
+Adam also achieved 100% classification accuracy
+with a very low final loss.
+
+The experiment demonstrates how different optimization
+algorithms update neural network parameters.
+
+Note: Learning rates differ between optimizer configurations.
+Therefore, these results do not establish a universal
+ranking of optimizer performance.
+
+7. OUTPUT FILES
+
+outputs/optimizer_results.npz
+outputs/optimizer_comparison.png
+
+8. TECHNOLOGIES USED
+
+Python
+NumPy
+Matplotlib
+
+9. CONCLUSION
+
+This project demonstrates the implementation and
+comparison of four popular neural network optimizers.
+
+It also provides practical experience with forward
+propagation, backpropagation, gradient updates,
+adaptive learning rates, and neural network training.
+
+================================================
+END OF PROJECT REPORT
